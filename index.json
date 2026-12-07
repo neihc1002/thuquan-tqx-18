@@ -42,6 +42,24 @@
       }
     },
     {
+      "id": "vn.liveclip",
+      "name": "Live Clip",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Xem lại clip phát trực tiếp, duyệt theo thể loại, người biểu diễn và thẻ, tìm kiếm nhanh.",
+      "icon": "icons/vn.liveclip.png",
+      "url": "vn.liveclip-1.0.0.tqx",
+      "size": 11167,
+      "sha256": "d5ca899573fe8c2f7bd5e23ef2d09420cb0b51f013f9a20e021d0b5dd4ada32e",
+      "signature": "akZY3WgKGoK52TnQETrwRyyBNydg2EtPQEYHeQOCpEJA81BKeqyXGh/FnpNCsaZc8idWY6HdsNs0ANdznYq4AA==",
+      "changelog": "Initial release",
+      "permissions": {
+        "cookies": "isolated",
+        "mediaProxy": true
+      }
+    },
+    {
       "id": "vn.phimai",
       "name": "Phim AI Vietsub",
       "version": "1.0.0",
