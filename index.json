@@ -1,0 +1,64 @@
+{
+  "$schema": "https://thuquan.app/tqx/repo.schema.json",
+  "name": "Thu Quan Repository 2",
+  "apiVersion": 1,
+  "publicKey": "cOaV1G7YqLCJGtUt9gffLn1o1P3k5DsP3EWtOLH1+EI=",
+  "extensions": [
+    {
+      "id": "vn.cliphay",
+      "name": "Clip Hay",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Xem clip ngắn Việt Nam, duyệt theo chuyên mục và thẻ, tìm kiếm nhanh.",
+      "icon": "icons/vn.cliphay.png",
+      "url": "vn.cliphay-1.0.0.tqx",
+      "size": 10123,
+      "sha256": "0434c9393ad38e63a924a76c9457a7c67e8d6fcb04d662c21aa6a547b7786b10",
+      "signature": "nJ08bdBQaIYxLgNw56K4RuQ9EEDZPHkNuiehNXuO83Xz+TXsDPJQIBmhGgVLah0sqwm7WR7jpVuTPAmWBMlPBA==",
+      "changelog": "Initial release",
+      "permissions": {
+        "cookies": "isolated",
+        "mediaProxy": true
+      }
+    },
+    {
+      "id": "vn.hoathinhhd",
+      "name": "Hoạt Hình HD",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Xem hoạt hình Vietsub Full HD, duyệt theo loại phim, năm và thể loại.",
+      "icon": "icons/vn.hoathinhhd.png",
+      "url": "vn.hoathinhhd-1.0.0.tqx",
+      "size": 18870,
+      "sha256": "28a01a83f6353d09d2f45cda8274aafe8cc35be5f6a34153d2691a6ccfe8f517",
+      "signature": "brnIiHhR1t1OZaJe/3y/mBrjmCDTJtYyAa+xsa1IKaycI42NthORRTmcEB2c0in+RZ4cQ4SJVTkhUwKZN8gqAQ==",
+      "changelog": "Initial release",
+      "permissions": {
+        "cookies": "isolated",
+        "browser": true,
+        "mediaProxy": true
+      }
+    },
+    {
+      "id": "vn.phimai",
+      "name": "Phim AI Vietsub",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Xem phim AI Vietsub / thuyết minh: phim bộ nhiều tập, nhiều server dự phòng.",
+      "icon": "icons/vn.phimai.png",
+      "url": "vn.phimai-1.0.0.tqx",
+      "size": 15447,
+      "sha256": "af88ec7d405b0907b6c56dbb5a7fffe09d7969b670d535ef1568ba81aa02362a",
+      "signature": "3Q/g8je8eMt73mYupRS134qd5Q5ezZs6Q9kk922iblDTJy8eb4fANUwen7KOrIcEW5IUvxvgzBva7hK52I9dCg==",
+      "changelog": "Initial release",
+      "permissions": {
+        "cookies": "isolated",
+        "browser": true,
+        "mediaProxy": true
+      }
+    }
+  ]
+}
