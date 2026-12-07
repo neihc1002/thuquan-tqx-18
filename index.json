@@ -23,6 +23,24 @@
       }
     },
     {
+      "id": "vn.clipviet",
+      "name": "Clip Việt",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Kho clip tự quay, duyệt theo chuyên mục, thẻ và lượt xem, tìm kiếm nhanh.",
+      "icon": "icons/vn.clipviet.png",
+      "url": "vn.clipviet-1.0.0.tqx",
+      "size": 7507,
+      "sha256": "3163a331999a9a48ef536bbc2e4e6b9e1565ccb143016288c36c5d20066d766d",
+      "signature": "SW+MUMRaO+fgT7XMbhVKIlVkNq8+Nk99QIJ9ZCdHnzxz8d6Q7tXJ9jgtSqcMP3lWGlRSs8ZrWL54q6caIn2aBg==",
+      "changelog": "Initial release",
+      "permissions": {
+        "cookies": "isolated",
+        "mediaProxy": true
+      }
+    },
+    {
       "id": "vn.hoathinhhd",
       "name": "Hoạt Hình HD",
       "version": "1.0.0",
